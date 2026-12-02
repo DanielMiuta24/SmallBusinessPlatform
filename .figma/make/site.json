@@ -1,0 +1,11 @@
+{
+  "title": "Small Business Platform",
+  "description": "Helps Kenyan small business owners track sales, expenses, products and stock, with a simple guided flow for recording payments and viewing financial reports.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
